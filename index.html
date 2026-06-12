@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Placement Prediction</title>
+</head>
+<body>
+
+<h1>Student Placement Prediction</h1>
+
+<form action="/predict" method="post">
+
+    CGPA:
+    <input type="number" step="0.1" name="cgpa"><br><br>
+
+    Aptitude:
+    <input type="number" name="aptitude"><br><br>
+
+    Communication:
+    <input type="number" name="communication"><br><br>
+
+    Internships:
+    <input type="number" name="internships"><br><br>
+
+    Projects:
+    <input type="number" name="projects"><br><br>
+
+    Backlogs:
+    <input type="number" name="backlogs"><br><br>
+
+    <button type="submit">
+        Predict
+    </button>
+
+</form>
+
+<h2>{{ prediction }}</h2>
+
+</body>
+</html>
